@@ -15,6 +15,8 @@ import certSantander24 from "./images/Section_quatro/Santander24.png";
 import certRihappy from "./images/Section_quatro/Rihappy.jpg";
 import certPython from "./images/Section_quatro/Python.png";
 import certJavaScript from "./images/Section_quatro/Fundamentos JS - IFRS.png";
+import certNode from "./images/Section_quatro/NodeJS - IFRS.png";
+import certProgramadorWeb from "./images/Section_quatro/Programador - Web - IFRS.png";
 import Projetos from "./components/Projetos";
 //
 import imgSinalizaAI from "./images/Section_cinco/SinalizaAI.png";
@@ -63,6 +65,37 @@ const certificados = [
       "Demoday",
       "Atividades de integração de equipe",
       "Planejamento de projetos",
+    ],
+  },
+  {
+    id: "programador-web",
+    imagem: certProgramadorWeb,
+    instituicao: "Instituto Federal - IFRS",
+    titulo: "Programador Web",
+    tipo: "Curso Livre",
+    cargaHoraria: "200h",
+    conteudo: [
+      "HTML",
+      "CSS",
+      "Lógica da Programação",
+      " JavaScript",
+      "Banco de Dados",
+      "Projetos de Sistemas Web.",
+    ],
+  },
+  {
+    id: "nodejs",
+    imagem: certNode,
+    instituicao: "Instituto Federal - IFRS",
+    titulo: "Node.js: Introdução ao Desenvolvimento de APIs Modernas",
+    tipo: "Curso Livre",
+    cargaHoraria: "40h",
+    conteudo: [
+      "Introdução ao Node.js",
+      "Fundamentos de APIs RESTful",
+      "Desenvolvimento de APIs com Express.js",
+      "Manipulação de Dados e Integração com Bancos de Dados",
+      "Autenticação e Autorização em APIs.",
     ],
   },
   {
